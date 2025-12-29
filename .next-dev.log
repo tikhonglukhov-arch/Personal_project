@@ -1,0 +1,577 @@
+
+> neurograph-os@0.1.0 web:dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 1358ms
+ ○ Compiling / ...
+ ✓ Compiled / in 4.8s (3901 modules)
+ GET / 200 in 4974ms
+ ✓ Compiled /api/chat in 419ms (2037 modules)
+ POST /api/chat 200 in 6034ms
+ POST /api/chat 200 in 4685ms
+ POST /api/chat 200 in 3124ms
+ POST /api/chat 200 in 5066ms
+ POST /api/chat 200 in 3872ms
+ ✓ Compiled in 473ms (3901 modules)
+ GET / 200 in 122ms
+ ✓ Compiled /api/chat in 127ms (2037 modules)
+ POST /api/chat 200 in 3283ms
+ POST /api/chat 200 in 3396ms
+ GET / 200 in 132ms
+ POST /api/chat 200 in 4198ms
+ ✓ Compiled in 220ms (1968 modules)
+ GET / 200 in 169ms
+ ✓ Compiled /api/chat in 213ms (2037 modules)
+ POST /api/chat 200 in 3523ms
+ POST /api/chat 200 in 5339ms
+ POST /api/chat 200 in 6247ms
+ ✓ Compiled in 234ms (1968 modules)
+ GET / 200 in 108ms
+ ✓ Compiled /api/chat in 197ms (2037 modules)
+ POST /api/chat 200 in 2933ms
+ POST /api/chat 200 in 6161ms
+ POST /api/chat 200 in 3972ms
+ POST /api/chat 200 in 4720ms
+ ✓ Compiled in 263ms (1968 modules)
+ GET / 200 in 105ms
+ ⨯ ./lib/prompts.ts
+Error: 
+  [31mx[0m Expected a semicolon
+    ,-[[36;1;4m/Users/tikhon.glukhov/cs/projects/mermaid/lib/prompts.ts[0m:20:1]
+ [2m20[0m | 
+ [2m21[0m | OUTPUT FORMAT:
+ [2m22[0m | - Text: User's Language.
+ [2m23[0m | - Code: ```mermaid ... ```
+    : [31;1m           ^^^^^^^[0m
+ [2m24[0m | `;
+ [2m25[0m | 
+ [2m26[0m | const CONSULTANT_BEHAVIOR =
+    `----
+
+  [31mx[0m Expression expected
+    ,-[[36;1;4m/Users/tikhon.glukhov/cs/projects/mermaid/lib/prompts.ts[0m:20:1]
+ [2m20[0m | 
+ [2m21[0m | OUTPUT FORMAT:
+ [2m22[0m | - Text: User's Language.
+ [2m23[0m | - Code: ```mermaid ... ```
+    : [31;1m                          ^[0m
+ [2m24[0m | `;
+ [2m25[0m | 
+ [2m26[0m | const CONSULTANT_BEHAVIOR =
+ [2m27[0m |   "Behavior: Act as a consultant. If the request is vague, ask clarifying questions (actors, steps, conditions) before drawing. Trigger: Only generate Mermaid when the user explicitly asks to draw/build or you have enough detail. Output: You may include normal text. The diagram code MUST be inside a ```mermaid ... ``` block.";
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./lib/prompts.ts
+./app/api/chat/route.ts
+ ○ Compiling /_not-found ...
+ ⨯ ./lib/prompts.ts
+Error: 
+  [31mx[0m Expected a semicolon
+    ,-[[36;1;4m/Users/tikhon.glukhov/cs/projects/mermaid/lib/prompts.ts[0m:20:1]
+ [2m20[0m | 
+ [2m21[0m | OUTPUT FORMAT:
+ [2m22[0m | - Text: User's Language.
+ [2m23[0m | - Code: ```mermaid ... ```
+    : [31;1m           ^^^^^^^[0m
+ [2m24[0m | `;
+ [2m25[0m | 
+ [2m26[0m | const CONSULTANT_BEHAVIOR =
+    `----
+
+  [31mx[0m Expression expected
+    ,-[[36;1;4m/Users/tikhon.glukhov/cs/projects/mermaid/lib/prompts.ts[0m:20:1]
+ [2m20[0m | 
+ [2m21[0m | OUTPUT FORMAT:
+ [2m22[0m | - Text: User's Language.
+ [2m23[0m | - Code: ```mermaid ... ```
+    : [31;1m                          ^[0m
+ [2m24[0m | `;
+ [2m25[0m | 
+ [2m26[0m | const CONSULTANT_BEHAVIOR =
+ [2m27[0m |   "Behavior: Act as a consultant. If the request is vague, ask clarifying questions (actors, steps, conditions) before drawing. Trigger: Only generate Mermaid when the user explicitly asks to draw/build or you have enough detail. Output: You may include normal text. The diagram code MUST be inside a ```mermaid ... ``` block.";
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./lib/prompts.ts
+./app/api/chat/route.ts
+ ⨯ ./lib/prompts.ts
+Error: 
+  [31mx[0m Expected a semicolon
+    ,-[[36;1;4m/Users/tikhon.glukhov/cs/projects/mermaid/lib/prompts.ts[0m:20:1]
+ [2m20[0m | 
+ [2m21[0m | OUTPUT FORMAT:
+ [2m22[0m | - Text: User's Language.
+ [2m23[0m | - Code: ```mermaid ... ```
+    : [31;1m           ^^^^^^^[0m
+ [2m24[0m | `;
+ [2m25[0m | 
+ [2m26[0m | const CONSULTANT_BEHAVIOR =
+    `----
+
+  [31mx[0m Expression expected
+    ,-[[36;1;4m/Users/tikhon.glukhov/cs/projects/mermaid/lib/prompts.ts[0m:20:1]
+ [2m20[0m | 
+ [2m21[0m | OUTPUT FORMAT:
+ [2m22[0m | - Text: User's Language.
+ [2m23[0m | - Code: ```mermaid ... ```
+    : [31;1m                          ^[0m
+ [2m24[0m | `;
+ [2m25[0m | 
+ [2m26[0m | const CONSULTANT_BEHAVIOR =
+ [2m27[0m |   "Behavior: Act as a consultant. If the request is vague, ask clarifying questions (actors, steps, conditions) before drawing. Trigger: Only generate Mermaid when the user explicitly asks to draw/build or you have enough detail. Output: You may include normal text. The diagram code MUST be inside a ```mermaid ... ``` block.";
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./lib/prompts.ts
+./app/api/chat/route.ts
+ ⨯ ./lib/prompts.ts
+Error: 
+  [31mx[0m Expected a semicolon
+    ,-[[36;1;4m/Users/tikhon.glukhov/cs/projects/mermaid/lib/prompts.ts[0m:20:1]
+ [2m20[0m | 
+ [2m21[0m | OUTPUT FORMAT:
+ [2m22[0m | - Text: User's Language.
+ [2m23[0m | - Code: ```mermaid ... ```
+    : [31;1m           ^^^^^^^[0m
+ [2m24[0m | `;
+ [2m25[0m | 
+ [2m26[0m | const CONSULTANT_BEHAVIOR =
+    `----
+
+  [31mx[0m Expression expected
+    ,-[[36;1;4m/Users/tikhon.glukhov/cs/projects/mermaid/lib/prompts.ts[0m:20:1]
+ [2m20[0m | 
+ [2m21[0m | OUTPUT FORMAT:
+ [2m22[0m | - Text: User's Language.
+ [2m23[0m | - Code: ```mermaid ... ```
+    : [31;1m                          ^[0m
+ [2m24[0m | `;
+ [2m25[0m | 
+ [2m26[0m | const CONSULTANT_BEHAVIOR =
+ [2m27[0m |   "Behavior: Act as a consultant. If the request is vague, ask clarifying questions (actors, steps, conditions) before drawing. Trigger: Only generate Mermaid when the user explicitly asks to draw/build or you have enough detail. Output: You may include normal text. The diagram code MUST be inside a ```mermaid ... ``` block.";
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./lib/prompts.ts
+./app/api/chat/route.ts
+ POST /api/chat 500 in 2606ms
+ GET / 500 in 9ms
+ GET / 500 in 14ms
+ GET / 500 in 15ms
+ GET / 500 in 13ms
+ GET / 500 in 5ms
+ ✓ Compiled /_error in 379ms (4186 modules)
+ GET /_next/static/webpack/42d27056269d37b9.webpack.hot-update.json 500 in 394ms
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET / 200 in 137ms
+ GET / 200 in 35ms
+ GET / 200 in 25ms
+ POST /api/chat 200 in 7189ms
+ ✓ Compiled in 230ms (2078 modules)
+ GET / 200 in 103ms
+ POST /api/chat 200 in 3790ms
+ ✓ Compiled in 214ms (2078 modules)
+ GET / 200 in 52ms
+ POST /api/chat 200 in 7546ms
+ ✓ Compiled in 223ms (2078 modules)
+ GET / 200 in 53ms
+ POST /api/chat 200 in 3815ms
+ ✓ Compiled in 1445ms (4197 modules)
+ POST /api/chat 200 in 3810ms
+ ✓ Compiled in 283ms (2119 modules)
+ ✓ Compiled in 136ms (2119 modules)
+ ⨯ ./app/page.tsx:6:1
+Module not found: Can't resolve '../components/preview/PreviewPanel'
+[0m [90m 4 |[39m [36mimport[39m [33mChatPanel[39m [36mfrom[39m [32m"../components/chat/ChatPanel"[39m[33m;[39m[0m
+[0m [90m 5 |[39m [36mimport[39m [33mCodeEditor[39m [36mfrom[39m [32m"../components/editor/CodeEditor"[39m[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 6 |[39m [36mimport[39m [33mPreviewPanel[39m [36mfrom[39m [32m"../components/preview/PreviewPanel"[39m[33m;[39m[0m
+[0m [90m   |[39m [31m[1m^[22m[39m[0m
+[0m [90m 7 |[39m [36mimport[39m [33mSettingsModal[39m [36mfrom[39m [32m"../components/settings/SettingsModal"[39m[33m;[39m[0m
+[0m [90m 8 |[39m [36mimport[39m { useStore } [36mfrom[39m [32m"../store/useStore"[39m[33m;[39m[0m
+[0m [90m 9 |[39m[0m
+
+https://nextjs.org/docs/messages/module-not-found
+ ⨯ ./app/page.tsx:6:1
+Module not found: Can't resolve '../components/preview/PreviewPanel'
+[0m [90m 4 |[39m [36mimport[39m [33mChatPanel[39m [36mfrom[39m [32m"../components/chat/ChatPanel"[39m[33m;[39m[0m
+[0m [90m 5 |[39m [36mimport[39m [33mCodeEditor[39m [36mfrom[39m [32m"../components/editor/CodeEditor"[39m[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 6 |[39m [36mimport[39m [33mPreviewPanel[39m [36mfrom[39m [32m"../components/preview/PreviewPanel"[39m[33m;[39m[0m
+[0m [90m   |[39m [31m[1m^[22m[39m[0m
+[0m [90m 7 |[39m [36mimport[39m [33mSettingsModal[39m [36mfrom[39m [32m"../components/settings/SettingsModal"[39m[33m;[39m[0m
+[0m [90m 8 |[39m [36mimport[39m { useStore } [36mfrom[39m [32m"../store/useStore"[39m[33m;[39m[0m
+[0m [90m 9 |[39m[0m
+
+https://nextjs.org/docs/messages/module-not-found
+ ⨯ ./app/page.tsx:6:1
+Module not found: Can't resolve '../components/preview/PreviewPanel'
+[0m [90m 4 |[39m [36mimport[39m [33mChatPanel[39m [36mfrom[39m [32m"../components/chat/ChatPanel"[39m[33m;[39m[0m
+[0m [90m 5 |[39m [36mimport[39m [33mCodeEditor[39m [36mfrom[39m [32m"../components/editor/CodeEditor"[39m[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 6 |[39m [36mimport[39m [33mPreviewPanel[39m [36mfrom[39m [32m"../components/preview/PreviewPanel"[39m[33m;[39m[0m
+[0m [90m   |[39m [31m[1m^[22m[39m[0m
+[0m [90m 7 |[39m [36mimport[39m [33mSettingsModal[39m [36mfrom[39m [32m"../components/settings/SettingsModal"[39m[33m;[39m[0m
+[0m [90m 8 |[39m [36mimport[39m { useStore } [36mfrom[39m [32m"../store/useStore"[39m[33m;[39m[0m
+[0m [90m 9 |[39m[0m
+
+https://nextjs.org/docs/messages/module-not-found
+ ✓ Compiled in 324ms (4130 modules)
+ ✓ Compiled in 302ms (4128 modules)
+ ✓ Compiled in 285ms (4128 modules)
+ ✓ Compiled in 140ms (2119 modules)
+ ✓ Compiled in 163ms (2119 modules)
+ GET / 200 in 134ms
+ ✓ Compiled /api/chat in 298ms (2078 modules)
+ POST /api/chat 200 in 5496ms
+ ✓ Compiled in 235ms (2009 modules)
+ GET / 200 in 147ms
+ ✓ Compiled /api/chat in 138ms (2078 modules)
+ POST /api/chat 200 in 6105ms
+ POST /api/chat 200 in 1427ms
+ POST /api/chat 200 in 1034ms
+ GET / 200 in 84ms
+ POST /api/chat 200 in 11232ms
+ GET / 200 in 35ms
+ POST /api/chat 200 in 9755ms
+ POST /api/chat 200 in 1835ms
+ GET / 200 in 27ms
+ POST /api/chat 200 in 6834ms
+ POST /api/chat 200 in 5933ms
+ ✓ Compiled in 224ms (2009 modules)
+ GET / 200 in 81ms
+ ✓ Compiled /api/chat in 222ms (2078 modules)
+ POST /api/chat 200 in 5717ms
+ POST /api/chat 200 in 5416ms
+ ✓ Compiled in 117ms (2078 modules)
+ GET / 200 in 69ms
+ POST /api/chat 200 in 4752ms
+ POST /api/chat 200 in 4755ms
+ ✓ Compiled in 930ms (4128 modules)
+ GET / 200 in 82ms
+ ✓ Compiled /api/chat in 148ms (2078 modules)
+ POST /api/chat 200 in 2899ms
+ POST /api/chat 200 in 3950ms
+ POST /api/chat 200 in 2153ms
+ ✓ Compiled in 908ms (4128 modules)
+ ✓ Compiled in 156ms (2119 modules)
+ ✓ Compiled in 135ms (2119 modules)
+ ✓ Compiled in 501ms (4128 modules)
+ ✓ Compiled /api/fix in 219ms (2078 modules)
+ POST /api/fix 200 in 3277ms
+ GET / 200 in 143ms
+ ✓ Compiled /api/chat in 115ms (2080 modules)
+ POST /api/chat 200 in 6414ms
+ POST /api/chat 200 in 9340ms
+ POST /api/chat 200 in 7920ms
+ POST /api/fix 200 in 7957ms
+ POST /api/fix 200 in 1828ms
+ GET / 200 in 148ms
+ ✓ Compiled in 236ms (2009 modules)
+ ✓ Compiled in 1497ms (4128 modules)
+ ✓ Compiled in 464ms (4128 modules)
+ ✓ Compiled in 126ms (2119 modules)
+ ✓ Compiled /api/chat in 204ms (2078 modules)
+ POST /api/chat 200 in 3251ms
+ ✓ Compiled in 1850ms (4128 modules)
+ ✓ Compiled in 219ms (4128 modules)
+ GET / 200 in 443ms
+ ✓ Compiled /api/chat in 293ms (2078 modules)
+ POST /api/chat 200 in 5008ms
+ POST /api/chat 200 in 5716ms
+ POST /api/chat 200 in 3307ms
+ ✓ Compiled in 468ms (4128 modules)
+ GET / 200 in 124ms
+ ✓ Compiled /api/chat in 223ms (2078 modules)
+ POST /api/chat 200 in 3422ms
+ POST /api/chat 200 in 2075ms
+ POST /api/chat 200 in 2958ms
+ POST /api/chat 200 in 2276ms
+ POST /api/chat 200 in 2890ms
+ POST /api/chat 200 in 2849ms
+ POST /api/chat 200 in 3419ms
+ POST /api/chat 200 in 2928ms
+ POST /api/chat 200 in 2710ms
+ POST /api/chat 200 in 3292ms
+ ✓ Compiled in 226ms (2009 modules)
+ ✓ Compiled /api/fix in 444ms (2078 modules)
+ POST /api/fix 200 in 4458ms
+ GET / 200 in 137ms
+ ✓ Compiled /api/chat in 141ms (2080 modules)
+ POST /api/chat 200 in 1814ms
+ POST /api/chat 200 in 4707ms
+ POST /api/chat 200 in 5768ms
+ POST /api/chat 200 in 6990ms
+ ✓ Compiled in 571ms (4128 modules)
+ ✓ Compiled in 123ms (2119 modules)
+ ✓ Compiled in 404ms (4114 modules)
+ ✓ Compiled in 219ms (4128 modules)
+ ✓ Compiled in 224ms (4128 modules)
+ ✓ Compiled in 396ms (2119 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1138ms (4117 modules)
+ GET / 200 in 108ms
+ GET /_next/static/css/app/layout.css?v=1767005436870 404 in 17ms
+ GET /_next/static/chunks/main-app.js?v=1767005436870 404 in 22ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 16ms
+ GET /_next/static/chunks/app/page.js 404 in 16ms
+ ✓ Compiled in 148ms (2121 modules)
+ ✓ Compiled in 165ms (2119 modules)
+ ✓ Compiled in 132ms (2119 modules)
+ ✓ Compiled /_not-found in 368ms (4117 modules)
+ ⨯ Error: Cannot find module '/Users/tikhon.glukhov/cs/projects/mermaid/.next/server/pages/_document.js'
+Require stack:
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/build/utils.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-server.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:219:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at mod.require (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:138:16)
+    at requirePage (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js:109:84)
+    at /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/build/utils.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ GET / 500 in 619ms
+ ⨯ Error: Cannot find module '/Users/tikhon.glukhov/cs/projects/mermaid/.next/server/pages/_document.js'
+Require stack:
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/build/utils.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-server.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:219:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at mod.require (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:138:16)
+    at requirePage (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js:109:84)
+    at /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/build/utils.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module '/Users/tikhon.glukhov/cs/projects/mermaid/.next/server/pages/_document.js'
+Require stack:
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/build/utils.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-server.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:219:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at mod.require (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:138:16)
+    at requirePage (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js:109:84)
+    at /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/build/utils.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ GET /_next/static/chunks/fallback/webpack.js 500 in 13ms
+ GET /_next/static/chunks/fallback/main.js 500 in 12ms
+ ⨯ Error: Cannot find module '/Users/tikhon.glukhov/cs/projects/mermaid/.next/server/pages/_document.js'
+Require stack:
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/build/utils.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-server.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:219:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at mod.require (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:138:16)
+    at requirePage (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js:109:84)
+    at /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/build/utils.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module '/Users/tikhon.glukhov/cs/projects/mermaid/.next/server/pages/_document.js'
+Require stack:
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/build/utils.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-server.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:219:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at mod.require (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:138:16)
+    at requirePage (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js:109:84)
+    at /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/build/utils.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module '/Users/tikhon.glukhov/cs/projects/mermaid/.next/server/pages/_document.js'
+Require stack:
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/build/utils.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-middleware.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-reloader-webpack.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-server.js
+- /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/start-server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:219:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at mod.require (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:138:16)
+    at requirePage (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js:109:84)
+    at /Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/require.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/load-components.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/build/utils.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-middleware.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/dev/hot-reloader-webpack.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/router-server.js',
+    '/Users/tikhon.glukhov/cs/projects/mermaid/node_modules/next/dist/server/lib/start-server.js'
+  ]
+}
+ GET /_next/static/chunks/fallback/react-refresh.js 500 in 15ms
+ GET /_next/static/chunks/fallback/pages/_app.js 500 in 14ms
+ GET /_next/static/chunks/fallback/pages/_error.js 500 in 14ms
+ ✓ Compiled in 740ms (4130 modules)
+ ✓ Compiled in 137ms (2120 modules)
+ ✓ Compiled in 144ms (2120 modules)
+ ✓ Compiled in 136ms (2120 modules)
+ ✓ Compiled in 152ms (2120 modules)
+ ✓ Compiled in 379ms (4116 modules)
+ ✓ Compiled in 300ms (4130 modules)
+ ✓ Compiled in 380ms (4130 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/tikhon.glukhov/cs/projects/mermaid/.next/cache/webpack/client-development/0.pack.gz_' -> '/Users/tikhon.glukhov/cs/projects/mermaid/.next/cache/webpack/client-development/0.pack.gz'
+ ✓ Compiled in 526ms (4130 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/tikhon.glukhov/cs/projects/mermaid/.next/cache/webpack/client-development/0.pack.gz_' -> '/Users/tikhon.glukhov/cs/projects/mermaid/.next/cache/webpack/client-development/0.pack.gz'
+ ✓ Compiled in 261ms (2120 modules)
+ ✓ Compiled in 141ms (2120 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/tikhon.glukhov/cs/projects/mermaid/.next/cache/webpack/client-development/0.pack.gz_' -> '/Users/tikhon.glukhov/cs/projects/mermaid/.next/cache/webpack/client-development/0.pack.gz'
+ ✓ Compiled in 320ms (2120 modules)
+ ✓ Compiled in 388ms (2120 modules)
+ ✓ Compiled in 411ms (2120 modules)
+ ✓ Compiled in 419ms (2120 modules)
+ ✓ Compiled in 839ms (4130 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/tikhon.glukhov/cs/projects/mermaid/.next/cache/webpack/client-development/0.pack.gz_' -> '/Users/tikhon.glukhov/cs/projects/mermaid/.next/cache/webpack/client-development/0.pack.gz'
+ ✓ Compiled in 762ms (4130 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/tikhon.glukhov/cs/projects/mermaid/.next/cache/webpack/client-development/0.pack.gz_' -> '/Users/tikhon.glukhov/cs/projects/mermaid/.next/cache/webpack/client-development/0.pack.gz'
+ ✓ Compiled in 749ms (4130 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/tikhon.glukhov/cs/projects/mermaid/.next/cache/webpack/client-development/0.pack.gz_' -> '/Users/tikhon.glukhov/cs/projects/mermaid/.next/cache/webpack/client-development/0.pack.gz'
+ ✓ Compiled in 927ms (4130 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/tikhon.glukhov/cs/projects/mermaid/.next/cache/webpack/client-development/0.pack.gz_' -> '/Users/tikhon.glukhov/cs/projects/mermaid/.next/cache/webpack/client-development/0.pack.gz'

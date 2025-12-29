@@ -1,0 +1,28 @@
+
+> neurograph-os@0.1.0 tauri
+> tauri dev
+
+     Running BeforeDevCommand (`npm run dev`)
+
+> neurograph-os@0.1.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 287 ms
+
+  ➜  Local:   http://localhost:5175/
+  ➜  Network: use --host to expose
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info Watching /Users/tikhon.glukhov/cs/projects/mermaid/src-tauri for changes...
+[1m[92m   Compiling[0m neurograph-os v0.1.0 (/Users/tikhon.glukhov/cs/projects/mermaid/src-tauri)
+[1m[96m    Building[0m [=======================> ] 440/442: neurograph-os(build)        [1m[96m    Building[0m [=======================> ] 441/442: neurograph-os(bin)          [K[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 1.75s
+[1m[92m     Running[0m `target/debug/neurograph-os`
+5:46:20 PM [vite] hmr update /src/components/SettingsModal.tsx, /src/index.css
+5:51:53 PM [vite] hmr update /src/components/SettingsModal.tsx, /src/index.css, /src/components/ChatInterface.tsx
+5:52:17 PM [vite] hmr update /src/components/SettingsModal.tsx, /src/index.css
+5:52:27 PM [vite] hmr update /src/components/ChatInterface.tsx, /src/index.css
+5:55:04 PM [vite] hmr update /src/components/ChatInterface.tsx, /src/index.css
+5:55:09 PM [vite] hmr update /src/components/ChatInterface.tsx, /src/index.css
+6:26:50 PM [vite] page reload tailwind.config.ts
+6:27:25 PM [vite] changed tsconfig file detected: /Users/tikhon.glukhov/cs/projects/mermaid/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+6:27:57 PM [vite] changed tsconfig file detected: /Users/tikhon.glukhov/cs/projects/mermaid/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
